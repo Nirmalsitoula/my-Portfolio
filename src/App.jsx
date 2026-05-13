@@ -11,7 +11,8 @@ import { Toaster } from "react-hot-toast";
 function App() {
   return (
     <>
-      <div>
+      {/* ADDED bg-gray-900 to ensure the entire page background is dark */}
+      <div className="bg-gray-900"> 
         <Navbar />
         <Home />
         <About />
