@@ -3,17 +3,19 @@ import java from "../../public/java.png";
 import python from "../../public/python.webp";
 import healthsystem from "../../public/img hms8.jpeg";
 import trip from "../../public/trip.png";
-import reactjs from "../../public/reactjs.png";
+//import reactjs from "../../public/reactjs.png";
 import nodejs from "../../public/node.png";
+import Flims from "../../public/Flims.png"
 
 function PortFolio() {
   const cardItem = [
     { id: 1, logo: healthsystem, name: "Health Monotoring system(IOT)", desc: "Focusing on Real-Time Visualization of Human body.", glow: "shadow-green-500/60" },
     { id: 2, logo: trip, name: "Trip Planner", desc: "Guide in your journey.", glow: "shadow-gray-500/60" },
-    { id: 3, logo: reactjs, name: "ReactJS", desc: "Frontend library for building UI.", glow: "shadow-cyan-500/60" },
+    { id: 3, logo: Flims, name: "Aura Flims", desc: "Expolring the cinematography.", glow: "shadow-cyan-500/60" },
     { id: 4, logo: nodejs, name: "NodeJS", desc: "JavaScript runtime for backend.", glow: "shadow-green-700/60" },
     { id: 5, logo: python, name: "Python", desc: "High-level programming language.", glow: "shadow-yellow-500/60" },
     { id: 6, logo: java, name: "Java", desc: "Object-oriented programming language.", glow: "shadow-red-600/60" },
+
   ];
 
   const cardRefs = useRef([]);
