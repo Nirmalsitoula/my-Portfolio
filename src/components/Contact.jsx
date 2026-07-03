@@ -142,7 +142,7 @@ function Contact() {
               tracking-widest transform hover:scale-[1.01]
             "
           >
-            SEND MESSAGE
+            SEND a Messagee
           </button>
         </form>
       </div>
